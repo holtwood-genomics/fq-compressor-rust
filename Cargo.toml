@@ -31,7 +31,7 @@ rayon = "=1.10.0"
 thiserror = "=1.0.69"
 byteorder = "=1.5.0"
 log = "=0.4.35"
-env_logger = "=0.11.11"
+env_logger = "=0.11.12"
 flate2 = { version = "=1.1.11", optional = true }
 # bzip2 0.6+ 要求 Rust 1.82；0.5.2 是当前 MSRV 可用的最新版本。
 bzip2 = { version = "=0.5.2", optional = true }
